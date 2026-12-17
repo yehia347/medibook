@@ -2,7 +2,7 @@ import '../variant.dart';
 
 String? validatePatientName(String? v){
   if (v==null || v.trim().isEmpty){
-    return 'Please enter the name of the patient';
+    return 'Enter the patient name';
   }
   return null;
 }

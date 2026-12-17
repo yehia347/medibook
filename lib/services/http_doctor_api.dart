@@ -4,7 +4,7 @@ import '../contract/services.dart';
 import '../models/doctor.dart';
 
 class HttpDoctorApi implements DoctorApi {
-  static const _url = 'https://jsonplaceholder.typicode.com/users';
+  static const _url = 'https://api.npoint.io/d5efefdc4ac87721263d' ;
   final http.Client _client;
 
   HttpDoctorApi({http.Client? client}) : _client = client ?? http.Client();
